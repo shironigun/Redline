@@ -41,6 +41,17 @@ Runs are recorded back to Azure DevOps, and every week the board's activity beco
 > Formerly `ADO_Tester`. The name comes from the line a release must not cross: Redline keeps the quality bar
 > visible from the first story to the last run.
 
+
+## Watch
+
+**The one that got through** — a bug reaches production, then the replay rewinds it to the test that should have caught it (56s).
+
+<!-- REDLINE TRAILER: replace this comment line with the https://github.com/user-attachments/assets/... URL (drag redline-trailer.mp4 into this PR's comment box to generate it) -->
+
+**Full walkthrough** — Redline end to end, from a user story to reviewed test cases, bug reports and API automation (3:24).
+
+<!-- REDLINE PROMO: replace this comment line with the https://github.com/user-attachments/assets/... URL (drag redline-promo.mp4 into this PR's comment box) -->
+
 ## Why Redline
 
 <p align="center">
