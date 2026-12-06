@@ -41,6 +41,21 @@ Runs are recorded back to Azure DevOps, and every week the board's activity beco
 > Formerly `ADO_Tester`. The name comes from the line a release must not cross: Redline keeps the quality bar
 > visible from the first story to the last run.
 
+
+## Watch
+
+**The one that got through** — a bug reaches production, then the replay rewinds it to the test that should have caught it (56s).
+
+<a href="https://shironigun.github.io/case-studies/ai-qa-workbench"><img src="https://shironigun.github.io/videos/redline-trailer-poster.jpg" alt="Watch the Redline trailer" width="420"></a>
+
+[▶ Play the trailer on the case study](https://shironigun.github.io/case-studies/ai-qa-workbench)
+
+**Full walkthrough** — Redline end to end, from a user story to reviewed test cases, bug reports and API automation (3:24).
+
+<a href="https://shironigun.github.io/case-studies/ai-qa-workbench"><img src="https://shironigun.github.io/videos/redline-promo-poster.jpg" alt="Watch the Redline walkthrough" width="640"></a>
+
+[▶ Play the walkthrough on the case study](https://shironigun.github.io/case-studies/ai-qa-workbench)
+
 ## Why Redline
 
 <p align="center">
