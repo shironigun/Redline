@@ -46,11 +46,15 @@ Runs are recorded back to Azure DevOps, and every week the board's activity beco
 
 **The one that got through** — a bug reaches production, then the replay rewinds it to the test that should have caught it (56s).
 
-<!-- REDLINE TRAILER: replace this comment line with the https://github.com/user-attachments/assets/... URL (drag redline-trailer.mp4 into this PR's comment box to generate it) -->
+<a href="https://shironigun.github.io/case-studies/ai-qa-workbench"><img src="https://shironigun.github.io/videos/redline-trailer-poster.jpg" alt="Watch the Redline trailer" width="420"></a>
+
+[▶ Play the trailer on the case study](https://shironigun.github.io/case-studies/ai-qa-workbench)
 
 **Full walkthrough** — Redline end to end, from a user story to reviewed test cases, bug reports and API automation (3:24).
 
-<!-- REDLINE PROMO: replace this comment line with the https://github.com/user-attachments/assets/... URL (drag redline-promo.mp4 into this PR's comment box) -->
+<a href="https://shironigun.github.io/case-studies/ai-qa-workbench"><img src="https://shironigun.github.io/videos/redline-promo-poster.jpg" alt="Watch the Redline walkthrough" width="640"></a>
+
+[▶ Play the walkthrough on the case study](https://shironigun.github.io/case-studies/ai-qa-workbench)
 
 ## Why Redline
 
